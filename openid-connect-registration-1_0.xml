@@ -552,8 +552,7 @@
 	    (using the <spanx style="verb">request_uri</spanx> parameter).
 	    Servers SHOULD support <spanx style="verb">RS256</spanx>.
 	    The value <spanx style="verb">none</spanx> MAY be used.
-	    The default, if omitted, is that any algorithm supported by
-	    the OP and the RP MAY be used.
+	    If omitted, the RP MUST sign Request Objects using an algorithm that is supported by both the OP and the RP.
 	  </t>
 
 	  <t hangText="request_object_encryption_alg">
