@@ -58,14 +58,14 @@
     </author>
 
     <author fullname="Chuck Mortimore" initials="C." surname="Mortimore">
-      <organization abbrev="Disney (was at Salesforce)">Disney</organization>
+      <organization abbrev="Ticketmaster (was at Salesforce)">Ticketmaster</organization>
       <address>
         <email>charliemortimore@gmail.com</email>
 	<uri>https://twitter.com/cmort</uri>
       </address>
     </author>
 
-    <date day="7" month="December" year="2026" />
+    <date day="26" month="December" year="2026" />
 
     <workgroup>OpenID Connect Working Group</workgroup>
 
@@ -5644,8 +5644,9 @@
 	  </t>
 	  <t>
 	    The Client authenticates in accordance with <!-- Section 2.2 of --> <xref
-	    target="OAuth.JWT">JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants</xref> and
-	    <xref target="OAuth.Assertions">Assertion Framework for OAuth 2.0 Client Authentication and Authorization Grants</xref>.
+	    target="OAuth.JWT">JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants</xref>,
+	    <xref target="OAuth.Assertions">Assertion Framework for OAuth 2.0 Client Authentication and Authorization Grants</xref>, and
+	    <xref target="RFC10070">Updates to OAuth 2.0 JSON Web Token (JWT) Client Authentication and Assertion-Based Authorization Grants</xref>.
 	    The JWT MUST contain the following REQUIRED Claim Values and
 	    MAY contain the following OPTIONAL Claim Values:
 	  </t>
@@ -5671,7 +5672,8 @@
 		REQUIRED.
 		Audience.
 		The <spanx style="verb">aud</spanx> (audience) Claim.
-		Value that identifies the Authorization Server as the intended audience.
+		Value that identifies the Authorization Server as the intended audience,
+		as described in <xref target="RFC10070"/>.
 		The Authorization Server MUST verify that it is the sole audience
 		for the token.
 		The Audience value MUST be the OP's Issuer Identifier
@@ -5724,8 +5726,9 @@
 	    Clients that have registered a public key sign a JWT using
 	    that key.
 	    The Client authenticates in accordance with <!-- Section 2.2 of --> <xref
-	    target="OAuth.JWT">JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants</xref> and
-	    <xref target="OAuth.Assertions">Assertion Framework for OAuth 2.0 Client Authentication and Authorization Grants</xref>.
+	    target="OAuth.JWT">JSON Web Token (JWT) Profile for OAuth 2.0 Client Authentication and Authorization Grants</xref>,
+	    <xref target="OAuth.Assertions">Assertion Framework for OAuth 2.0 Client Authentication and Authorization Grants</xref>, and
+	    <xref target="RFC10070">Updates to OAuth 2.0 JSON Web Token (JWT) Client Authentication and Assertion-Based Authorization Grants</xref>.
 	    The JWT MUST contain the following REQUIRED Claim Values and
 	  MAY contain the following OPTIONAL Claim Values:</t>
 
@@ -8398,6 +8401,24 @@
   <seriesInfo name="DOI" value="10.17487/RFC9325"/>
 </reference>
 
+<!-- Reference from https://bib.ietf.org/public/rfc/bibxml/reference.RFC.10070.xml -->
+
+<reference anchor="RFC10070" target="https://www.rfc-editor.org/info/rfc10070">
+  <front>
+    <title>Updates to OAuth 2.0 JSON Web Token (JWT) Client Authentication and Assertion-Based Authorization Grants</title>
+    <author fullname="M.B. Jones" initials="M.B." surname="Jones"/>
+    <author fullname="B. Campbell" initials="B." surname="Campbell"/>
+    <author fullname="C. Mortimore" initials="C." surname="Mortimore"/>
+    <author fullname="F. Skokan" initials="F." surname="Skokan"/>
+    <date month="November" year="2026"/>
+    <abstract>
+      <t>This document updates RFCs 7521, 7522, 7523, and 9126 with respect to the treatment of audience values in OAuth 2.0 Client Assertion Authentication and Assertion-based Authorization Grants to address a security vulnerability identified in the previous requirements for those audience values in multiple OAuth 2.0 specifications.</t>
+    </abstract>
+  </front>
+  <seriesInfo name="RFC" value="10070"/>
+  <seriesInfo name="DOI" value="10.17487/RFC10070"/>
+</reference>
+
       <!-- Reference from https://bib.ietf.org/public/rfc/bibxml4/reference.W3C.SPSD-html401-20180327.xml -->
 
 <reference anchor="W3C.SPSD-html401-20180327" target="https://www.w3.org/TR/2018/SPSD-html401-20180327/">
@@ -8548,8 +8569,6 @@
 	<seriesInfo name="RFC" value="7518"/>
 	<seriesInfo name="DOI" value="10.17487/RFC7518"/>
       </reference>
-
-      <!-- TBD Update the following reference to rfc7523bis when it is ready -->
 
       <!-- Reference from https://bib.ietf.org/public/rfc/bibxml/reference.RFC.7523.xml with change to anchor="OAuth.JWT" -->
 
@@ -9506,7 +9525,7 @@
 	  <t>Torsten Lodderstedt (torsten@lodderstedt.net), independent (was at Deutsche Telekom)</t>
 	  <t>James Manger (James.H.Manger@team.telstra.com), Telstra</t>
 	  <t>Nov Matake (nov@matake.jp), independent</t>
-	  <t>Chuck Mortimore (charliemortimore@gmail.com), Disney (was at Salesforce)</t>
+	  <t>Chuck Mortimore (charliemortimore@gmail.com), Ticketmaster (was at Salesforce)</t>
 	  <t>Anthony Nadalin (nadalin@prodigy.net), independent (was at Microsoft)</t>
 	  <t>Hideki Nara (hdknr@ic-tact.co.jp), Tact Communications</t>
 	  <t>Axel Nennker (axel.nennker@telekom.de), Deutsche Telekom</t>
@@ -9569,6 +9588,9 @@
       <t>
 	-37
         <list style="symbols">
+	  <t>
+	    Reference RFC 10070.
+	  </t>
 	  <t>
 	    Omitted claims and parameters should not be represented as null or empty string values.
 	  </t>
