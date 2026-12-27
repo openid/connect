@@ -4578,9 +4578,8 @@
 	  and <spanx style="verb">aud</spanx> (audience) as members.
 	  The <spanx style="verb">iss</spanx> value SHOULD be the Client ID of the RP,
 	  unless it was signed by a different party than the RP.
-	  The <spanx style="verb">aud</spanx> value MUST be
+	  The sole <spanx style="verb">aud</spanx> (audience) value MUST be
 	  the OP's Issuer Identifier.
-	  It MUST be passed as a string and not a single-element array.
 	</t>
 	<t>
 	  The Request Object MAY also be encrypted using <xref target="JWE">JWE</xref>
@@ -5674,10 +5673,9 @@
 		The <spanx style="verb">aud</spanx> (audience) Claim.
 		Value that identifies the Authorization Server as the intended audience,
 		as described in <xref target="RFC10070"/>.
+		The sole audience value MUST be the OP's Issuer Identifier.
 		The Authorization Server MUST verify that it is the sole audience
 		for the token.
-		The Audience value MUST be the OP's Issuer Identifier
-		passed as a string, and not a single-element array.
 	      </t>
 
 	      <t hangText="jti">
@@ -9589,7 +9587,7 @@
 	-37
         <list style="symbols">
 	  <t>
-	    Reference RFC 10070.
+	    Align audience handling with RFC 10070.
 	  </t>
 	  <t>
 	    Omitted claims and parameters should not be represented as null or empty string values.
