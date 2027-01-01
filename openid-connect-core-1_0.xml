@@ -65,7 +65,7 @@
       </address>
     </author>
 
-    <date day="7" month="December" year="2026" />
+    <date day="1" month="January" year="2027" />
 
     <workgroup>OpenID Connect Working Group</workgroup>
 
@@ -9522,7 +9522,7 @@
     </section>
 
     <section anchor="Notices" title="Notices">
-      <t>Copyright (c) 2026 The OpenID Foundation.</t>
+      <t>Copyright (c) 2027 The OpenID Foundation.</t>
       <t>
 	The OpenID Foundation (OIDF) grants to any Contributor, developer,
 	implementer, or other interested party a non-exclusive, royalty free,
